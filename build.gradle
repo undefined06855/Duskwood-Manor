@@ -27,6 +27,8 @@ repositories {
             includeGroup "maven.modrinth"
         }
     }
+
+     maven { url = "https://maven.bawnorton.com/releases" }
 }
 
 loom {
@@ -57,6 +59,8 @@ dependencies {
     modImplementation "org.ladysnake.cardinal-components-api:cardinal-components-world:${project.cca_version}"
     modImplementation "org.ladysnake.cardinal-components-api:cardinal-components-entity:${project.cca_version}"
     modImplementation "org.ladysnake.cardinal-components-api:cardinal-components-scoreboard:${project.cca_version}"
+
+    include(implementation(annotationProcessor("com.github.bawnorton.mixinsquared:mixinsquared-fabric:0.3.9")))
 }
 
 processResources {

@@ -1,4 +1,10 @@
 # Duskwood Manor Changelog
+## v1.3.0
+- Ported to Wathe 1.4.x
+- Fixed an issue where chat would not show messages in Hitman
+- Fixed the mod not building in some cases
+- Fixed an unnecessary dependency on a higher Fabric version to what the modpack has by default
+
 ## v1.2.0
 - Fixed hover tooltip showing "Killer Cohort" for every player in Hitman
 - Fixed instinct highight not working in spectator mode in Hitman
