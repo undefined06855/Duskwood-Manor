@@ -7,9 +7,9 @@ by using the `/wathe:start` command!
 
 Join the Discord at https://discord.gg/vvgf9By77!
 
-Note: At this point (Nov. 2026), the project is very old and I will likely not be updating it anymore. Pull requests
-will certainly still be merged! There are still a few issues with the Hitman gamemode, as well as speed concerns with
-resetting the map, but these will likely not be addressed.
+Note: At this point (Nov. 2026), the project is old and I will likely not be updating it anymore. Pull requests
+will certainly still be merged and are welcome! There are still a few issues with the Hitman gamemode, as well as speed concerns with
+resetting the map, but these will probably not be addressed.
 
 ## Setup
 For setup instructions, please see the
@@ -34,7 +34,10 @@ I'm not sure of a better solution for.
 
 No AI code though!
 
+If you wish to take source code not originally from Wathe, please ask (and ideally credit for large chunks).
+
 ## Credits
-- Somewhat Grand for the map!
+- doctor4t for small snippets of code
+- Somewhat Grand for the Duskwood Manor map
 - [dank_meme](https://github.com/dankmeme01/) for the translation of one language key into Russian
-- That one guy who made an AI pull request on this repository
+- That one guy who made an unmerged evil AI pull request on this repository
